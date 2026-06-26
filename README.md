@@ -4,23 +4,24 @@
 
 ---
 
-## Profile
+# SYSTEM PROFILE
 
-I am focused on building practical technology solutions through software engineering, artificial intelligence, interactive systems, and immersive product development.
+I build practical technology systems focused on artificial intelligence engineering, full stack architecture, interactive software systems, game development, and intelligent automation.
 
-My work spans full stack engineering, machine learning systems, game development, 3D workflows, and intelligent automation. I build with a product-first mindset — combining technical depth, creativity, and problem-solving to create systems with real-world impact.
+My work combines engineering, design thinking, and product development — with a long-term goal of building future-ready intelligent systems capable of solving real-world problems at scale.
 
-My long-term vision is to engineer future-ready intelligent systems and contribute to global innovation.
+Currently focused on building **JARVIS**, an intelligent personal assistant ecosystem integrating software intelligence with hardware systems.
 
 ---
 
-## Engineering Stack
+# ENGINEERING STACK
 
 <table>
 <tr>
 <td valign="top" width="25%">
 
 ### Languages
+
 <p>
 <img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp,c"/>
 </p>
@@ -29,6 +30,7 @@ My long-term vision is to engineer future-ready intelligent systems and contribu
 <td valign="top" width="25%">
 
 ### Frontend
+
 <p>
 <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite"/>
 </p>
@@ -37,6 +39,7 @@ My long-term vision is to engineer future-ready intelligent systems and contribu
 <td valign="top" width="25%">
 
 ### Backend
+
 <p>
 <img src="https://skillicons.dev/icons?i=nodejs,express"/>
 </p>
@@ -45,6 +48,7 @@ My long-term vision is to engineer future-ready intelligent systems and contribu
 <td valign="top" width="25%">
 
 ### Database
+
 <p>
 <img src="https://skillicons.dev/icons?i=supabase,firebase,mongodb,mysql"/>
 </p>
@@ -58,6 +62,7 @@ My long-term vision is to engineer future-ready intelligent systems and contribu
 <td valign="top" width="25%">
 
 ### Game Engines
+
 <p>
 <img src="https://skillicons.dev/icons?i=unity,unreal,godot"/>
 </p>
@@ -66,6 +71,7 @@ My long-term vision is to engineer future-ready intelligent systems and contribu
 <td valign="top" width="25%">
 
 ### 3D Workflow
+
 <p>
 <img src="https://skillicons.dev/icons?i=blender"/>
 </p>
@@ -74,6 +80,7 @@ My long-term vision is to engineer future-ready intelligent systems and contribu
 <td valign="top" width="25%">
 
 ### Tools
+
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,figma,postman"/>
 </p>
@@ -82,13 +89,12 @@ My long-term vision is to engineer future-ready intelligent systems and contribu
 <td valign="top" width="25%">
 
 ### Editors
+
 <p>
 <img src="https://skillicons.dev/icons?i=vscode"/>
 </p>
 
-<p>
 VS Code • Cursor • Claude • ChatGPT
-</p>
 
 </td>
 </tr>
@@ -96,29 +102,27 @@ VS Code • Cursor • Claude • ChatGPT
 
 ---
 
-## Featured Engineering Projects
+# PRODUCT ARCHITECTURE
 
 <table>
 <tr>
 <td width="50%">
 
-### JARVIS
-**Personal AI Assistant with Hardware Integration**
+### JARVIS OS
 
-An advanced intelligent assistant architecture focused on voice interaction, automation workflows, hardware communication, and real-time decision systems.
+Intelligent assistant architecture integrating voice intelligence, automation workflows, hardware communication systems, and adaptive decision infrastructure.
 
-**Domain:** Artificial Intelligence Systems
+`Artificial Intelligence` `Automation` `Hardware Systems`
 
 </td>
 
 <td width="50%">
 
-### AI Farming Assistant
-**Agricultural Intelligence Platform**
+### AI FARM Intelligence Engine
 
-AI-powered assistant designed to help farmers with crop insights, recommendations, and smart agriculture workflows.
+Agricultural intelligence system focused on crop assistance, smart recommendations, predictive systems, and farmer automation workflows.
 
-**Domain:** AI + Agriculture
+`Machine Learning` `AI Agents` `Agriculture Tech`
 
 </td>
 </tr>
@@ -126,23 +130,21 @@ AI-powered assistant designed to help farmers with crop insights, recommendation
 <tr>
 <td width="50%">
 
-### Food Share Connect
-**Social Impact Distribution Platform**
+### FOOD SHARE CONNECT
 
-A platform designed to reduce food waste and improve community distribution systems.
+Social engineering platform designed to optimize food distribution pipelines and reduce large scale food waste through smart system coordination.
 
-**Domain:** Social Technology
+`Social Platform` `Backend Architecture`
 
 </td>
 
 <td width="50%">
 
-### Professional Portfolio Website
-**Developer Identity Platform**
+### PORTFOLIO ENGINE
 
-A premium portfolio designed to showcase engineering projects, technical capabilities, and product development.
+Modern developer identity platform engineered to showcase product development, technical engineering, and scalable system design.
 
-**Domain:** Frontend Engineering
+`Frontend Systems` `Design Systems`
 
 </td>
 </tr>
@@ -150,12 +152,11 @@ A premium portfolio designed to showcase engineering projects, technical capabil
 <tr>
 <td width="50%">
 
-### Student Portal Management System
-**Academic Workflow System**
+### STUDENT SYSTEM PORTAL
 
-A management platform for handling student workflows, records, and educational system interactions.
+Educational workflow management infrastructure for handling academic systems, authentication layers, and internal automation pipelines.
 
-**Domain:** Software Systems
+`Software Systems` `Database Systems`
 
 </td>
 </tr>
@@ -163,55 +164,63 @@ A management platform for handling student workflows, records, and educational s
 
 ---
 
-## Interactive Development
+# INTERACTIVE SYSTEM ENGINEERING
 
-My engineering work also extends into interactive systems and game development.
+Software engineering is not limited to web systems.
 
-Current areas of focus:
+I actively work on interactive system development with strong focus on performance architecture and system design.
 
-- Gameplay Logic Systems  
-- Real Time Rendering  
-- Interactive UI Systems  
-- Game Architecture  
-- 3D Asset Pipelines  
-- Physics Based Systems  
-- Unreal Engine Development  
-- Unity Systems  
-- Godot Exploration  
+Current engineering domains:
 
-I approach game development with the same mindset as software engineering — performance, scalability, and system design.
+```text
+UNREAL ENGINE SYSTEM DESIGN
+UNITY GAME ARCHITECTURE
+GODOT ENGINE EXPLORATION
+REAL TIME RENDERING PIPELINES
+GAMEPLAY LOGIC SYSTEMS
+PHYSICS BASED INTERACTION
+INTERACTIVE USER INTERFACE DESIGN
+3D WORKFLOW DEVELOPMENT
+DIGITAL ENVIRONMENT BUILDING
+```
+
+Building games has taught me how to engineer systems beyond traditional software development.
 
 ---
 
-## Current Engineering Work
+# LIVE DEVELOPMENT STATUS
 
-```bash
-booting JARVIS_CORE...
+```yaml
+SYSTEM BUILD REPORT
+
+AI Voice Layer:
+  status: operational
+  progress: 92%
+
+Autonomous Agent Core:
+  status: training
+  progress: 88%
+
+Hardware Communication Layer:
+  status: building
+  progress: 79%
+
+Automation Engine:
+  status: active
+  progress: 86%
+
+Decision Intelligence Core:
+  status: online
+  progress: 83%
+
+JARVIS Central System:
+  status: expanding
+  progress: ongoing
 ```
-
-Current active development:
-
-```bash
-[LOADING]
-Voice Interface Module ............. Active
-AI Agent System .................... Active
-Automation Engine .................. Active
-Hardware Integration Layer ......... Active
-Real Time Intelligence Core ........ Active
-System Expansion ................... In Progress
-```
-
-Future build targets:
-
-- Personal Assistant Ecosystem  
-- Smart Device Integration  
-- Autonomous AI Agents  
-- Multi-device Synchronization  
-- Context-aware Decision Engine  
 
 ---
 
-## GitHub Analytics
+# ENGINEERING TELEMETRY
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=SANJAYDURAI77&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
@@ -223,75 +232,85 @@ Future build targets:
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SANJAYDURAI77&theme=tokyonight&no-frame=true&row=1&column=6"/>
-</p>
-
-<p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=SANJAYDURAI77&theme=tokyo-night&hide_border=true"/>
 </p>
 
 ---
 
-## Developer Arcade
+# FLAPPY BIRD ENGINEERING SIMULATOR
 
 ```text
-FLAPPY BIRD // ENGINEERING MODE
+PRESS SPACE TO BUILD
+
+           __
+        __(o )>
+        \ <_. )
+         `---'
+
+PIPELINE STATUS
+
+AI ENGINEERING          ████████████
+GAME DEVELOPMENT        ███████████
+3D SYSTEMS             █████████
+FULL STACK SYSTEMS     ████████████
+AUTOMATION SYSTEMS     ██████████
+CREATIVE DESIGN        ███████████
+PRODUCT THINKING       ████████████
 ```
 
 ```text
-SCOREBOARD
-
-AI Systems .................... ██████████
-Game Development .............. █████████
-3D Workflows .................. ████████
-Full Stack Systems ............ ██████████
-Automation .................... ███████
-Creativity .................... ███████████
+CURRENT SCORE : BUILDING PRODUCTS
+HIGH SCORE    : FUTURE ENGINEER
+MODE          : NEVER STOP BUILDING
 ```
+
+---
+
+# SANJAY OS TERMINAL
+
+```
+BOOT SEQUENCE INITIATED
+
+> boot --initialize SANJAY_CORE
+
+[OK] Loading Engineer Identity
+[OK] Connecting Artificial Intelligence Framework
+[OK] Initializing Full Stack Runtime
+[OK] Launching Unreal Engine Environment
+[OK] Connecting Blender Creative Pipeline
+[OK] Loading Automation Infrastructure
+[OK] Establishing JARVIS Cognitive Core
+[OK] Synchronizing Future Technology Systems
+
+---------------------------------------------
+
+ENGINEER STATUS : ONLINE
+
+NAME            : SANJAY D
+
+VERSION         : SANJAY_OS v2.0
+
+CURRENT MISSION : BUILD FUTURE TECHNOLOGY
+
+TARGET          : GLOBAL AI ENGINEER
+
+SYSTEM MODE     : ACTIVE
+```
+
+---
+
+# CONNECT NETWORK
 
 <p align="center">
-  <img src="https://media.giphy.com/media/l0HlBO7eyXzSZkJri/giphy.gif" width="250"/>
+
+<a href="https://github.com/SANJAYDURAI77">GitHub</a> • <a href="https://www.linkedin.com/in/sanjay-d-702427395/">LinkedIn</a> • <a href="mailto:elitesanjay777@gmail.com">Email</a>
+
 </p>
 
-```text
-STATUS: KEEP BUILDING
-MISSION: SHIP PRODUCTS
-```
-
----
-
-## JARVIS Terminal
-
-```bash
-> initialize_sanjay_os
-
-loading engineer profile...
-loading ai modules...
-loading game engine systems...
-loading creative pipeline...
-loading jarvis core...
-
-status: ONLINE
-version: SANJAY_OS v1.0
-mission: build the future
-```
-
----
-
-## Contact
-
-<p align="center">
-
-<a href="https://github.com/SANJAYDURAI77">GitHub</a> •
-<a href="https://www.linkedin.com/in/sanjay-d-702427395/">LinkedIn</a> •
-<a href="mailto:elitesanjay777@gmail.com">Email</a>
-
-</p>
-
 ---
 
 <p align="center">
-  
-**Building products. Engineering systems. Creating the future.**
+
+BUILDING SYSTEMS • ENGINEERING PRODUCTS • CREATING FUTURE TECHNOLOGY
 
 </p>
