@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d" width="260" height="94" viewBox="0 0 260 94">
+<title id="t">Portfolio</title><desc id="d"></desc>
+<defs><clipPath id="clip"><rect width="260" height="94" rx="22"/></clipPath></defs>
+<g clip-path="url(#clip)"><rect x="0" y="0" width="260" height="94" rx="0" fill="#0a0f18" /><text x="130" y="59" fill="#f3f7fc" font-size="39" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="middle" >Portfolio</text><rect x="1" y="1" width="258" height="92" rx="22" fill="none" stroke="#303d51" stroke-width="2"/></g>
+</svg>

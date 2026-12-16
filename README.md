@@ -1,47 +1,102 @@
 <img src="./assets/studio/profile.svg" width="100%" alt="Sanjay D · Machine learning and frontend engineering">
 
 <p align="center">
+  <a href="#user-content-skill-map"><img src="./assets/studio/nav-skills.svg" width="24%" alt="Skills"></a>
   <a href="#user-content-selected-projects"><img src="./assets/studio/nav-projects.svg" width="24%" alt="Projects"></a>
   <a href="#user-content-model-lab"><img src="./assets/studio/nav-lab.svg" width="24%" alt="Model lab"></a>
-  <a href="#user-content-skill-map"><img src="./assets/studio/nav-skills.svg" width="24%" alt="Skills"></a>
-  <a href="https://www.linkedin.com/in/sanjay-d-702427395/"><img src="./assets/studio/nav-linkedin.svg" width="24%" alt="LinkedIn"></a>
+  <a href="#user-content-activity"><img src="./assets/explorer/nav-activity.svg" width="24%" alt="Activity"></a>
 </p>
 
-I'm **Sanjay D**, a B.Tech student in AI and machine learning. I use React and TypeScript to build interfaces for AI tools. My current project is **JARVIS**, a voice assistant for controlling my devices.
+I'm **Sanjay D**, a B.Tech student in AI and machine learning. I build interfaces for AI tools, from a multilingual crop assistant to a chatbot that runs on my laptop. I'm currently building **JARVIS** to control my devices by voice.
+
+## Skill map
+
+Select a category to open an example from my code or portfolio.
+
+<p align="center">
+  <a href="https://github.com/SANJAYDURAI77/REG_STD_PORTAL/blob/main/components/CGPACalculator.tsx#L7-L43" title="Languages · Python, TypeScript, JavaScript and C++. Open the TypeScript grade calculator."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/stack-languages-small.svg"><img src="./assets/explorer/stack-languages.svg" width="32%" alt="Languages · Python, TypeScript, JavaScript and C++. Open the TypeScript grade calculator."></picture></a>
+  <a href="https://github.com/SANJAYDURAI77/PORTFOLIO-WEBSITE/blob/main/src/components/BeforeAfterSlider.tsx#L20-L48" title="Frontend · React, HTML, CSS and Tailwind CSS. Open the React slider."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/stack-frontend-small.svg"><img src="./assets/explorer/stack-frontend.svg" width="32%" alt="Frontend · React, HTML, CSS and Tailwind CSS. Open the React slider."></picture></a>
+  <a href="https://github.com/SANJAYDURAI77/AI-FARMING-ASSISTANT/blob/main/server.js#L62-L83" title="Backend · Node.js, Express, Supabase and MySQL. Open the image analysis route."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/stack-backend-small.svg"><img src="./assets/explorer/stack-backend.svg" width="32%" alt="Backend · Node.js, Express, Supabase and MySQL. Open the image analysis route."></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/SANJAYDURAI77/SMART-LIFE-ROBOTHON-/blob/main/rand.py#L87-L103" title="ML and data · NumPy, pandas, scikit-learn and Matplotlib. Open the training pipeline."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/stack-data-small.svg"><img src="./assets/explorer/stack-data.svg" width="32%" alt="ML and data · NumPy, pandas, scikit-learn and Matplotlib. Open the training pipeline."></picture></a>
+  <a href="https://github.com/SANJAYDURAI77/PORTFOLIO-WEBSITE/blob/main/src/components/sections/SkillsSection.tsx#L13-L39" title="Games and 3D · Unity, Unreal Engine, Blender and Godot. View my game development tools."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/stack-games-small.svg"><img src="./assets/explorer/stack-games.svg" width="32%" alt="Games and 3D · Unity, Unreal Engine, Blender and Godot. View my game development tools."></picture></a>
+  <a href="https://github.com/SANJAYDURAI77/PORTFOLIO-WEBSITE/blob/main/vite.config.ts#L6-L28" title="Tools · Git, Figma, Vite and VS Code. See how Vite resolves my Figma assets."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/stack-tools-small.svg"><img src="./assets/explorer/stack-tools.svg" width="32%" alt="Tools · Git, Figma, Vite and VS Code. See how Vite resolves my Figma assets."></picture></a>
+</p>
+
+<details>
+<summary><strong>All skills</strong> · Languages, libraries and tools by name</summary>
+
+- **Languages** · Python, TypeScript, JavaScript, C++, C, Java and SQL
+- **Frontend** · React, HTML, CSS and Tailwind CSS
+- **Backend and databases** · Node.js, Express, Supabase and MySQL
+- **AI and data** · NumPy, pandas, scikit-learn, Matplotlib, Gemini and LM Studio
+- **Games and 3D** · Unity, Unreal Engine, Blender and Godot
+- **Development and design** · Git, Figma, Vite and VS Code
+
+</details>
 
 ## Selected projects
 
-<p><a href="https://github.com/SANJAYDURAI77/AI-FARMING-ASSISTANT"><picture><source media="(max-width: 650px)" srcset="./assets/studio/farm-compact.svg"><img src="./assets/studio/farm.svg" width="100%" alt="AI Farming Assistant. Check leaf photos for signs of disease. Built with React, Express and Gemini. Open the repository."></picture></a></p>
-
-<p><a href="https://github.com/SANJAYDURAI77/SMART-LIFE-ROBOTHON-/blob/main/rand.py"><picture><source media="(max-width: 650px)" srcset="./assets/studio/models-compact.svg"><img src="./assets/studio/models.svg" width="100%" alt="Wholesale customer classification. I compared eight models on retail and hospitality data using Python, pandas and scikit-learn. Open the code."></picture></a></p>
-
-<p><a href="https://github.com/SANJAYDURAI77/JARCHATBOT"><picture><source media="(max-width: 650px)" srcset="./assets/studio/jar-compact.svg"><img src="./assets/studio/jar.svg" width="100%" alt="JAR Chatbot. A chat interface for a local language model, built with TypeScript, Vite and LM Studio. Open the repository."></picture></a></p>
-
-**All repositories** &nbsp; [Recently updated](https://github.com/SANJAYDURAI77?tab=repositories) &nbsp; · &nbsp; [Most starred](https://github.com/SANJAYDURAI77?tab=repositories&sort=stargazers)
-
+<table>
+<tr>
+<td width="50%" valign="top">
+<p><a href="https://github.com/SANJAYDURAI77/AI-FARMING-ASSISTANT" title="AI Farming Assistant · React, Node.js, Express and TypeScript. Open the source."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/work-farm-small.svg"><img src="./assets/explorer/work-farm.svg" width="100%" alt="AI Farming Assistant · React, Node.js, Express and TypeScript. Open the source."></picture></a></p>
+<p>Check a leaf photo for signs of disease with an English, Tamil or Malayalam interface.</p>
 <details>
-<summary><strong>Code walkthrough</strong> · Photo uploads, model evaluation and local chat</summary>
-
-**01 · AI Farming Assistant**  
-The [upload screen](https://github.com/SANJAYDURAI77/AI-FARMING-ASSISTANT/blob/main/views/DiseaseDetect.tsx) previews a leaf photo before sending it to the [Express server](https://github.com/SANJAYDURAI77/AI-FARMING-ASSISTANT/blob/main/server.js). The interface supports English, Tamil and Malayalam. Gemini returns structured data so symptoms and prevention tips can appear separately.
-
-**02 · Customer classification**  
-In [the training script](https://github.com/SANJAYDURAI77/SMART-LIFE-ROBOTHON-/blob/main/rand.py), I held out 20% of the data for testing. For each cross-validation fold, the scaler learned the mean and variance from the training rows alone. [Compare the eight models](#user-content-model-lab).
-
-**03 · JAR Chatbot**  
-The [chat component](https://github.com/SANJAYDURAI77/JARCHATBOT/blob/main/src/components/ChatInterface.tsx) sends the conversation history with each question. A [Vite proxy](https://github.com/SANJAYDURAI77/JARCHATBOT/blob/main/vite.config.ts) connects it to LM Studio on my laptop. If the connection fails, the chat explains how to start the local server.
-
+<summary><strong>Trace a leaf photo</strong></summary>
+<p>The <a href="https://github.com/SANJAYDURAI77/AI-FARMING-ASSISTANT/blob/main/views/DiseaseDetect.tsx#L16-L43">React upload form</a> shows a preview and clears the last result. When the user requests a check, the <a href="https://github.com/SANJAYDURAI77/AI-FARMING-ASSISTANT/blob/main/server.js#L62-L83">Express route</a> sends the photo to Gemini and asks for symptoms and prevention tips.</p>
 </details>
-
+</td>
+<td width="50%" valign="top">
+<p><a href="https://github.com/SANJAYDURAI77/SMART-LIFE-ROBOTHON-/blob/main/rand.py" title="Customer classification · Python, NumPy, pandas and scikit-learn. Open the source."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/work-models-small.svg"><img src="./assets/explorer/work-models.svg" width="100%" alt="Customer classification · Python, NumPy, pandas and scikit-learn. Open the source."></picture></a></p>
+<p>Compare eight classifiers on spending by retailers and hospitality businesses.</p>
 <details>
-<summary><strong>More projects</strong> · Campus tools, Smart Life and my portfolio</summary>
-
-- [Semester GPA simulator](https://github.com/SANJAYDURAI77/REG_STD_PORTAL/blob/main/components/CGPACalculator.tsx) lets students change grades and credits to see how their semester average shifts.
-- [Faculty dashboard](https://github.com/SANJAYDURAI77/HICET_MON_PORTAL/blob/main/components/TeacherDashboard.tsx) puts a teacher's schedule and assigned students in one view.
-- [Smart Life](https://github.com/SANJAYDURAI77/SMART-LIFE-ROBOTHON-/blob/main/components/AIChefAssistant.tsx) turns a list of ingredients into a recipe.
-- [Portfolio source](https://github.com/SANJAYDURAI77/PORTFOLIO-WEBSITE) includes a draggable [before-and-after slider](https://github.com/SANJAYDURAI77/PORTFOLIO-WEBSITE/blob/main/src/components/BeforeAfterSlider.tsx).
-
+<summary><strong>Does the metric change the winner?</strong></summary>
+<p>Five models scored 93.18% on the test set. A support vector machine led on <a href="https://github.com/SANJAYDURAI77/SMART-LIFE-ROBOTHON-/blob/main/rand.py#L87-L103">cross-validation</a>, while k-nearest neighbors led on ROC AUC. <a href="#user-content-model-lab">Compare all three rankings.</a></p>
 </details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<p><a href="https://github.com/SANJAYDURAI77/JARCHATBOT" title="JAR Chatbot · TypeScript, React and Vite. Open the source."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/work-jar-small.svg"><img src="./assets/explorer/work-jar.svg" width="100%" alt="JAR Chatbot · TypeScript, React and Vite. Open the source."></picture></a></p>
+<p>Chat with a local language model in LM Studio and ask follow-up questions.</p>
+<details>
+<summary><strong>What if the model is offline?</strong></summary>
+<p>The <a href="https://github.com/SANJAYDURAI77/JARCHATBOT/blob/main/src/components/ChatInterface.tsx#L71-L93">chat interface</a> sends the conversation through a <a href="https://github.com/SANJAYDURAI77/JARCHATBOT/blob/main/vite.config.ts#L59-L66">Vite proxy</a>. If the server is offline, the <a href="https://github.com/SANJAYDURAI77/JARCHATBOT/blob/main/src/components/ChatInterface.tsx#L108-L119">error handler</a> tells the user to load a model in LM Studio and stops the typing indicator.</p>
+</details>
+</td>
+<td width="50%" valign="top">
+<p><a href="https://github.com/SANJAYDURAI77/REG_STD_PORTAL/blob/main/components/CGPACalculator.tsx" title="Semester GPA · React, TypeScript and Vite. Open the source."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/work-gpa-small.svg"><img src="./assets/explorer/work-gpa.svg" width="100%" alt="Semester GPA · React, TypeScript and Vite. Open the source."></picture></a></p>
+<p>Four credits at A and two at O give an 8.67 GPA. What if the A becomes an A+?</p>
+<details>
+<summary><strong>Reveal the new GPA</strong></summary>
+<p><strong>9.33</strong>. The four-credit course gains one point per credit. That adds four points across six credits, raising the average by two thirds of a point. See the <a href="https://github.com/SANJAYDURAI77/REG_STD_PORTAL/blob/main/constants.tsx#L44-L52">grade scale</a> and <a href="https://github.com/SANJAYDURAI77/REG_STD_PORTAL/blob/main/components/CGPACalculator.tsx#L35-L43">weighted calculation</a>.</p>
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<p><a href="https://github.com/SANJAYDURAI77/SMART-LIFE-ROBOTHON-/blob/main/components/AIChefAssistant.tsx" title="Smart Life · React, TypeScript and Vite. Open the source."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/work-chef-small.svg"><img src="./assets/explorer/work-chef.svg" width="100%" alt="Smart Life · React, TypeScript and Vite. Open the source."></picture></a></p>
+<p>Turn a list of ingredients into a recipe with step-by-step cooking instructions.</p>
+<details>
+<summary><strong>How does the recipe fit the UI?</strong></summary>
+<p>The <a href="https://github.com/SANJAYDURAI77/SMART-LIFE-ROBOTHON-/blob/main/services/geminiService.ts#L9-L31">Gemini response schema</a> requires a name, ingredients, steps and a chef’s note. The <a href="https://github.com/SANJAYDURAI77/SMART-LIFE-ROBOTHON-/blob/main/components/AIChefAssistant.tsx#L90-L120">recipe view</a> can render the ingredients and steps as separate lists.</p>
+</details>
+</td>
+<td width="50%" valign="top">
+<p><a href="https://github.com/SANJAYDURAI77/PORTFOLIO-WEBSITE/blob/main/src/components/BeforeAfterSlider.tsx" title="Portfolio slider · Figma, React, TypeScript and Vite. Open the source."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/work-portfolio-small.svg"><img src="./assets/explorer/work-portfolio.svg" width="100%" alt="Portfolio slider · Figma, React, TypeScript and Vite. Open the source."></picture></a></p>
+<p>Drag a divider to compare the early and finished versions of a design.</p>
+<details>
+<summary><strong>How does dragging work?</strong></summary>
+<p>The <a href="https://github.com/SANJAYDURAI77/PORTFOLIO-WEBSITE/blob/main/src/components/BeforeAfterSlider.tsx#L20-L48">same handler</a> reads a mouse or touch position. It divides the distance from the left edge by the width of the image and limits the result to 0–100%. The divider stays inside the frame.</p>
+</details>
+</td>
+</tr>
+</table>
+
+[Faculty dashboard](https://github.com/SANJAYDURAI77/HICET_MON_PORTAL/blob/main/components/TeacherDashboard.tsx#L128-L187) &nbsp; · &nbsp; [Recently updated](https://github.com/SANJAYDURAI77?tab=repositories) &nbsp; · &nbsp; [Most starred](https://github.com/SANJAYDURAI77?tab=repositories&sort=stargazers)
 
 ## Model lab
 
@@ -113,6 +168,20 @@ The closest signal is amber. That would win with just one vote. Look at the next
 
 </details>
 
-## Skill map
+## Activity
 
-<picture><source media="(max-width: 650px)" srcset="./assets/studio/skills-compact.svg"><img src="./assets/studio/skills.svg" width="100%" alt="AI and data — Python, NumPy, pandas and scikit-learn. Frontend — React, TypeScript, JavaScript and CSS. Backend — Node.js, Express, SQL and Supabase. Games and 3D — C++, Unity, Unreal Engine and Blender. Tools — Git, Figma, Vite and LM Studio."></picture>
+Open a month to see a change I made in 2026, or jump to my [live contribution calendar](#contribution-day-component-0-0).
+
+<p align="center">
+  <a href="https://github.com/SANJAYDURAI77/PORTFOLIO-WEBSITE/commit/14c4c68bed60a348139a5136ac5678732221124a" title="January 2026 · 4 contributions. See the fix for the portfolio build directory."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/month-jan-small.svg"><img src="./assets/explorer/month-jan.svg" width="32%" alt="January 2026 · 4 contributions. See the fix for the portfolio build directory."></picture></a>
+  <a href="https://github.com/SANJAYDURAI77/AI-FARMING-ASSISTANT/commit/081592f42788a0c79ad790d4e6b22e6b1ed30188" title="June 2026 · 17 contributions. Open the initial AI Farming Assistant commit."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/month-jun-small.svg"><img src="./assets/explorer/month-jun.svg" width="32%" alt="June 2026 · 17 contributions. Open the initial AI Farming Assistant commit."></picture></a>
+  <a href="https://github.com/SANJAYDURAI77/SMART-LIFE-ROBOTHON-/commit/bc35fd4e0fd1d3809888b3c05d3d7bdb0f913ca3" title="July 2026 · 7 contributions. See the Smart Life documentation update."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/month-jul-small.svg"><img src="./assets/explorer/month-jul.svg" width="32%" alt="July 2026 · 7 contributions. See the Smart Life documentation update."></picture></a>
+</p>
+
+## Connect
+
+<p align="center">
+  <a href="https://github.com/SANJAYDURAI77?tab=repositories" title="GitHub · Browse all my public repositories."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/contact-github-small.svg"><img src="./assets/explorer/contact-github.svg" width="32%" alt="GitHub · Browse all my public repositories."></picture></a>
+  <a href="https://www.linkedin.com/in/sanjay-d-702427395/" title="LinkedIn · Connect with Sanjay D."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/contact-linkedin-small.svg"><img src="./assets/explorer/contact-linkedin.svg" width="32%" alt="LinkedIn · Connect with Sanjay D."></picture></a>
+  <a href="https://github.com/SANJAYDURAI77/PORTFOLIO-WEBSITE" title="Portfolio · Explore the source code."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/contact-portfolio-small.svg"><img src="./assets/explorer/contact-portfolio.svg" width="32%" alt="Portfolio · Explore the source code."></picture></a>
+</p>
