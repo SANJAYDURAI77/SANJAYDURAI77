@@ -1,17 +1,31 @@
-<img src="./assets/studio/profile.svg" width="100%" alt="Sanjay D · Machine learning and frontend engineering">
+<picture><source media="(max-width: 700px)" srcset="./assets/studio/sanjay-software-engineer-mobile.svg"><img src="./assets/studio/sanjay-software-engineer.svg" width="100%" alt="Sanjay D · Software Engineer · Full-stack development, AI and machine learning, computer vision, natural language processing, workflow automation and game development"></picture>
 
 <p align="center">
-  <a href="#user-content-skill-map"><img src="./assets/studio/nav-skills.svg" width="24%" alt="Skills"></a>
+  <a href="#user-content-technical-skills"><img src="./assets/studio/nav-skills.svg" width="24%" alt="Skills"></a>
   <a href="#user-content-selected-projects"><img src="./assets/studio/nav-projects.svg" width="24%" alt="Projects"></a>
   <a href="#user-content-model-lab"><img src="./assets/studio/nav-lab.svg" width="24%" alt="Model lab"></a>
   <a href="#user-content-activity"><img src="./assets/explorer/nav-activity.svg" width="24%" alt="Activity"></a>
 </p>
 
-I'm **Sanjay D**, a B.Tech student in AI and machine learning. I build interfaces for AI tools, from a multilingual crop assistant to a chatbot that runs on my laptop. I'm currently building **JARVIS** to control my devices by voice.
+## About me
 
-## Skill map
+I'm **Sanjay D**, a software engineer and B.Tech student in AI and machine learning. I build full-stack applications, from database design and REST APIs to responsive React interfaces. I also work on computer vision, natural language processing and game development.
 
-Select a category to open an example from my code or portfolio.
+I'm building **JARVIS**, a personal assistant that uses voice commands to automate multi-step tasks.
+
+<a name="skill-map"></a>
+## Technical skills
+
+- **Languages** · Python, Java, TypeScript, C, C++ (basic), SQL
+- **Frontend** · React, HTML5, CSS3, Vite
+- **Backend** · Node.js, REST API development
+- **AI / Machine Learning** · TensorFlow, PyTorch, scikit-learn, OpenCV, Hugging Face
+- **Databases** · Firebase, SQL
+- **Game Development** · Unity, Unreal Engine, Godot, Blender
+- **Developer Tools** · Git, GitHub, VS Code, Cursor, Figma
+
+<details>
+<summary><strong>Explore code examples</strong> · See how I use these tools</summary>
 
 <p align="center">
   <a href="https://github.com/SANJAYDURAI77/REG_STD_PORTAL/blob/main/components/CGPACalculator.tsx#L7-L43" title="Languages · Python, TypeScript, JavaScript and C++. Open the TypeScript grade calculator."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/stack-languages-small.svg"><img src="./assets/explorer/stack-languages.svg" width="32%" alt="Languages · Python, TypeScript, JavaScript and C++. Open the TypeScript grade calculator."></picture></a>
@@ -24,16 +38,6 @@ Select a category to open an example from my code or portfolio.
   <a href="https://github.com/SANJAYDURAI77/PORTFOLIO-WEBSITE/blob/main/src/components/sections/SkillsSection.tsx#L13-L39" title="Games and 3D · Unity, Unreal Engine, Blender and Godot. View my game development tools."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/stack-games-small.svg"><img src="./assets/explorer/stack-games.svg" width="32%" alt="Games and 3D · Unity, Unreal Engine, Blender and Godot. View my game development tools."></picture></a>
   <a href="https://github.com/SANJAYDURAI77/PORTFOLIO-WEBSITE/blob/main/vite.config.ts#L6-L28" title="Tools · Git, Figma, Vite and VS Code. See how Vite resolves my Figma assets."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/stack-tools-small.svg"><img src="./assets/explorer/stack-tools.svg" width="32%" alt="Tools · Git, Figma, Vite and VS Code. See how Vite resolves my Figma assets."></picture></a>
 </p>
-
-<details>
-<summary><strong>All skills</strong> · Languages, libraries and tools by name</summary>
-
-- **Languages** · Python, TypeScript, JavaScript, C++, C, Java and SQL
-- **Frontend** · React, HTML, CSS and Tailwind CSS
-- **Backend and databases** · Node.js, Express, Supabase and MySQL
-- **AI and data** · NumPy, pandas, scikit-learn, Matplotlib, Gemini and LM Studio
-- **Games and 3D** · Unity, Unreal Engine, Blender and Godot
-- **Development and design** · Git, Figma, Vite and VS Code
 
 </details>
 
