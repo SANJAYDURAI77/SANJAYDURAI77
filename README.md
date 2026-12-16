@@ -11,7 +11,7 @@ I'm **Sanjay D**, a B.Tech AI & ML student. I turned the voting rule from one of
 
 ## Skill map
 
-<picture><source media="(max-width: 650px)" srcset="https://raw.githubusercontent.com/SANJAYDURAI77/SANJAYDURAI77/main/assets/skills-mobile.svg?v=2"><img src="https://raw.githubusercontent.com/SANJAYDURAI77/SANJAYDURAI77/main/assets/skills.svg?v=2" width="100%" alt="AI and data — Python, NumPy, pandas and scikit-learn. Frontend — React, TypeScript, JavaScript and CSS. Backend — Node.js, Express, SQL and Supabase. Games and 3D — C++, Unity, Unreal Engine and Blender. Tools — Git, Figma, Vite and LM Studio."></picture>
+<picture><source media="(max-width: 650px)" srcset="https://raw.githubusercontent.com/SANJAYDURAI77/SANJAYDURAI77/eee2fba5204bee47a6b9a423a24c222496b07bb7/assets/skills-mobile.svg"><img src="https://raw.githubusercontent.com/SANJAYDURAI77/SANJAYDURAI77/eee2fba5204bee47a6b9a423a24c222496b07bb7/assets/skills.svg" width="100%" alt="AI and data — Python, NumPy, pandas and scikit-learn. Frontend — React, TypeScript, JavaScript and CSS. Backend — Node.js, Express, SQL and Supabase. Games and 3D — C++, Unity, Unreal Engine and Blender. Tools — Git, Figma, Vite and LM Studio."></picture>
 
 ## Selected projects
 
