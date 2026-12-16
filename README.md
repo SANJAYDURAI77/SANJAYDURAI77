@@ -1,316 +1,87 @@
-<p align="center">
-  <img src="YOUR_BANNER_IMAGE_LINK_HERE" width="100%" alt="Sanjay D Banner"/>
-</p>
-
----
-
-# SYSTEM PROFILE
-
-I build practical technology systems focused on artificial intelligence engineering, full stack architecture, interactive software systems, game development, and intelligent automation.
-
-My work combines engineering, design thinking, and product development — with a long-term goal of building future-ready intelligent systems capable of solving real-world problems at scale.
-
-Currently focused on building **JARVIS**, an intelligent personal assistant ecosystem integrating software intelligence with hardware systems.
-
----
-
-# ENGINEERING STACK
-
-<table>
-<tr>
-<td valign="top" width="25%">
-
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp,c"/>
-</p>
-
-</td>
-<td valign="top" width="25%">
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite"/>
-</p>
-
-</td>
-<td valign="top" width="25%">
-
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express"/>
-</p>
-
-</td>
-<td valign="top" width="25%">
-
-### Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=supabase,firebase,mongodb,mysql"/>
-</p>
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td valign="top" width="25%">
-
-### Game Engines
-
-<p>
-<img src="https://skillicons.dev/icons?i=unity,unreal,godot"/>
-</p>
-
-</td>
-<td valign="top" width="25%">
-
-### 3D Workflow
-
-<p>
-<img src="https://skillicons.dev/icons?i=blender"/>
-</p>
-
-</td>
-<td valign="top" width="25%">
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,figma,postman"/>
-</p>
-
-</td>
-<td valign="top" width="25%">
-
-### Editors
-
-<p>
-<img src="https://skillicons.dev/icons?i=vscode"/>
-</p>
-
-VS Code • Cursor • Claude • ChatGPT
-
-</td>
-</tr>
-</table>
-
----
-
-# PRODUCT ARCHITECTURE
-
-<table>
-<tr>
-<td width="50%">
-
-### JARVIS OS
-
-Intelligent assistant architecture integrating voice intelligence, automation workflows, hardware communication systems, and adaptive decision infrastructure.
-
-`Artificial Intelligence` `Automation` `Hardware Systems`
-
-</td>
-
-<td width="50%">
-
-### AI FARM Intelligence Engine
-
-Agricultural intelligence system focused on crop assistance, smart recommendations, predictive systems, and farmer automation workflows.
-
-`Machine Learning` `AI Agents` `Agriculture Tech`
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### FOOD SHARE CONNECT
-
-Social engineering platform designed to optimize food distribution pipelines and reduce large scale food waste through smart system coordination.
-
-`Social Platform` `Backend Architecture`
-
-</td>
-
-<td width="50%">
-
-### PORTFOLIO ENGINE
-
-Modern developer identity platform engineered to showcase product development, technical engineering, and scalable system design.
-
-`Frontend Systems` `Design Systems`
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### STUDENT SYSTEM PORTAL
-
-Educational workflow management infrastructure for handling academic systems, authentication layers, and internal automation pipelines.
-
-`Software Systems` `Database Systems`
-
-</td>
-</tr>
-</table>
-
----
-
-# INTERACTIVE SYSTEM ENGINEERING
-
-Software engineering is not limited to web systems.
-
-I actively work on interactive system development with strong focus on performance architecture and system design.
-
-Current engineering domains:
-
-```text
-UNREAL ENGINE SYSTEM DESIGN
-UNITY GAME ARCHITECTURE
-GODOT ENGINE EXPLORATION
-REAL TIME RENDERING PIPELINES
-GAMEPLAY LOGIC SYSTEMS
-PHYSICS BASED INTERACTION
-INTERACTIVE USER INTERFACE DESIGN
-3D WORKFLOW DEVELOPMENT
-DIGITAL ENVIRONMENT BUILDING
-```
-
-Building games has taught me how to engineer systems beyond traditional software development.
-
----
-
-# LIVE DEVELOPMENT STATUS
-
-```yaml
-SYSTEM BUILD REPORT
-
-AI Voice Layer:
-  status: operational
-  progress: 92%
-
-Autonomous Agent Core:
-  status: training
-  progress: 88%
-
-Hardware Communication Layer:
-  status: building
-  progress: 79%
-
-Automation Engine:
-  status: active
-  progress: 86%
-
-Decision Intelligence Core:
-  status: online
-  progress: 83%
-
-JARVIS Central System:
-  status: expanding
-  progress: ongoing
-```
-
----
-
-# ENGINEERING TELEMETRY
+<img src="./assets/last-train.svg" width="100%" alt="Sanjay D · AI and machine learning · Frontend development. Byte watches the last train cross a mountain lake at sunset.">
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SANJAYDURAI77&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SANJAYDURAI77&theme=tokyonight&hide_border=true" width="48%"/>
+  <a href="#selected-projects"><strong>Projects</strong></a> &nbsp; · &nbsp;
+  <a href="#play-route-77"><strong>Play Route 77</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/sanjay-d-702427395/">LinkedIn</a>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SANJAYDURAI77&layout=compact&theme=tokyonight&hide_border=true" width="40%"/>
-</p>
+I'm **Sanjay D**, a B.Tech student in AI and machine learning. I build web apps with React and TypeScript and experiment with games in Unity. My current project is **JARVIS**, a personal assistant for controlling devices by voice.
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SANJAYDURAI77&theme=tokyo-night&hide_border=true"/>
-</p>
+## Selected projects
 
----
+<img src="./assets/leaf.svg" width="26" height="26" align="center" alt=""> **[AI Farming Assistant](https://github.com/SANJAYDURAI77/AI-FARMING-ASSISTANT)** &nbsp; `React` `Express` `Gemini`
 
-# FLAPPY BIRD ENGINEERING SIMULATOR
+Farmers can upload a leaf photo to check for signs of disease. The interface supports English, Tamil and Malayalam.
 
-```text
-PRESS SPACE TO BUILD
+<details>
+<summary>Follow a leaf photo through the app</summary>
 
-           __
-        __(o )>
-        \ <_. )
-         `---'
+The [upload screen](https://github.com/SANJAYDURAI77/AI-FARMING-ASSISTANT/blob/main/views/DiseaseDetect.tsx) previews the photo before sending it to the [Express server](https://github.com/SANJAYDURAI77/AI-FARMING-ASSISTANT/blob/main/server.js). The server asks Gemini for a structured response so the app can show symptoms, treatment suggestions and prevention tips separately.
 
-PIPELINE STATUS
+</details>
 
-AI ENGINEERING          ████████████
-GAME DEVELOPMENT        ███████████
-3D SYSTEMS             █████████
-FULL STACK SYSTEMS     ████████████
-AUTOMATION SYSTEMS     ██████████
-CREATIVE DESIGN        ███████████
-PRODUCT THINKING       ████████████
-```
+<img src="./assets/models.svg" width="26" height="26" align="center" alt=""> **[Wholesale customer classification](https://github.com/SANJAYDURAI77/SMART-LIFE-ROBOTHON-/blob/main/rand.py)** &nbsp; `Python` `scikit-learn`
 
-```text
-CURRENT SCORE : BUILDING PRODUCTS
-HIGH SCORE    : FUTURE ENGINEER
-MODE          : NEVER STOP BUILDING
-```
+Can spending on six product categories distinguish retailers from hotels, restaurants and cafés? I compared eight classifiers on the UCI Wholesale Customers dataset.
 
----
+<details>
+<summary>Five models tied on accuracy. What separated them?</summary>
 
-# SANJAY OS TERMINAL
+On my test split, five models scored **93.18% accuracy**. K-nearest neighbors had the highest ROC AUC of the eight at **0.949**. ROC AUC measures how well a model ranks customers from the two groups across different decision thresholds.
 
-```
-BOOT SEQUENCE INITIATED
+[Compare the results](https://github.com/SANJAYDURAI77/SMART-LIFE-ROBOTHON-/blob/main/results_summary.csv) · [See the ROC curves](https://github.com/SANJAYDURAI77/SMART-LIFE-ROBOTHON-/blob/main/fig5_roc.png) · [Try the idea in Route 77](#play-route-77)
 
-> boot --initialize SANJAY_CORE
+</details>
 
-[OK] Loading Engineer Identity
-[OK] Connecting Artificial Intelligence Framework
-[OK] Initializing Full Stack Runtime
-[OK] Launching Unreal Engine Environment
-[OK] Connecting Blender Creative Pipeline
-[OK] Loading Automation Infrastructure
-[OK] Establishing JARVIS Cognitive Core
-[OK] Synchronizing Future Technology Systems
+<img src="./assets/chat.svg" width="26" height="26" align="center" alt=""> **[JAR Chatbot](https://github.com/SANJAYDURAI77/JARCHATBOT)** &nbsp; `TypeScript` `Vite` `LM Studio`
 
----------------------------------------------
+A chat interface for a language model running on my laptop. It sends the conversation history with each question so the model can follow up.
 
-ENGINEER STATUS : ONLINE
+<details>
+<summary>What happens if the local model is offline?</summary>
 
-NAME            : SANJAY D
+The [chat component](https://github.com/SANJAYDURAI77/JARCHATBOT/blob/main/src/components/ChatInterface.tsx) tells the user to start LM Studio and load a model. The [Vite proxy](https://github.com/SANJAYDURAI77/JARCHATBOT/blob/main/vite.config.ts) routes chat requests to the local server on port 1234 during development.
 
-VERSION         : SANJAY_OS v2.0
+</details>
 
-CURRENT MISSION : BUILD FUTURE TECHNOLOGY
+<details>
+<summary><strong>More builds</strong> · Campus tools, Smart Life and my portfolio</summary>
 
-TARGET          : GLOBAL AI ENGINEER
+- [Semester GPA simulator](https://github.com/SANJAYDURAI77/REG_STD_PORTAL/blob/main/components/CGPACalculator.tsx) lets students change grades and credits to see how their semester average shifts.
+- [Faculty dashboard](https://github.com/SANJAYDURAI77/HICET_MON_PORTAL/blob/main/components/TeacherDashboard.tsx) puts a teacher's schedule and assigned students in one view.
+- [Smart Life](https://github.com/SANJAYDURAI77/SMART-LIFE-ROBOTHON-/blob/main/components/AIChefAssistant.tsx) turns a list of ingredients into a recipe.
+- [Portfolio source](https://github.com/SANJAYDURAI77/PORTFOLIO-WEBSITE) includes a draggable [before-and-after slider](https://github.com/SANJAYDURAI77/PORTFOLIO-WEBSITE/blob/main/src/components/BeforeAfterSlider.tsx).
 
-SYSTEM MODE     : ACTIVE
-```
+</details>
 
----
+## Play Route 77
 
-# CONNECT NETWORK
+Byte needs to catch the last train. The **three closest signals** on the grid each get one vote. Mint diamonds vote for the mint train and amber triangles vote for the amber train. **Pick a train to see if Byte makes it.**
 
-<p align="center">
+<img src="./assets/route-77.svg" width="100%" alt="Byte is at the origin. Mint diamonds are at (−2, −1), (2, 2), (5, 2) and (−7, −2). Amber triangles are at (1, −1), (−4, 1), (4, −1), (−7, 2), (7, −1) and (−2, 3). Each grid square is one unit.">
 
-<a href="https://github.com/SANJAYDURAI77">GitHub</a> • <a href="https://www.linkedin.com/in/sanjay-d-702427395/">LinkedIn</a> • <a href="mailto:elitesanjay777@gmail.com">Email</a>
+<details>
+<summary><strong>▲ Board the amber train</strong></summary>
 
-</p>
+The closest signal is amber. That would win with just one vote. Look at the next two signals, one above Byte on the left and one below on the right, and try again.
 
----
+</details>
 
-<p align="center">
+<details>
+<summary><strong>◆ Board the mint train</strong></summary>
 
-BUILDING SYSTEMS • ENGINEERING PRODUCTS • CREATING FUTURE TECHNOLOGY
+**Made it!** Two mint diamonds outvote the nearest amber triangle. You just ran a **k-nearest neighbors** classifier by eye, with `k = 3`.
 
-</p>
+<img src="./assets/route-77-answer.svg" width="100%" alt="The three nearest signals are one amber triangle and two mint diamonds. Mint wins 2–1.">
+
+</details>
+
+<details>
+<summary><strong>Bonus round</strong> · What changes with seven votes?</summary>
+
+**Amber wins 4–3.** The signals stayed in place. Changing how many neighbors vote changed the prediction. I used [seven neighbors in my Python experiment](https://github.com/SANJAYDURAI77/SMART-LIFE-ROBOTHON-/blob/main/rand.py).
+
+<img src="./assets/route-77-seven.svg" width="100%" alt="The seven closest signals include four amber triangles and three mint diamonds.">
+
+</details>
