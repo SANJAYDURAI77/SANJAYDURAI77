@@ -1,8 +1,8 @@
 <img src="./assets/last-train.svg" width="100%" alt="Sanjay D · AI and machine learning · Frontend development. Byte watches the last train cross a mountain lake at sunset.">
 
 <p align="center">
-  <a href="#selected-projects"><strong>Projects</strong></a> &nbsp; · &nbsp;
-  <a href="#play-route-77"><strong>Play Route 77</strong></a> &nbsp; · &nbsp;
+  <a href="#user-content-selected-projects"><strong>Projects</strong></a> &nbsp; · &nbsp;
+  <a href="#user-content-play-route-77"><strong>Play Route 77</strong></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/sanjay-d-702427395/">LinkedIn</a>
 </p>
 
@@ -30,7 +30,7 @@ Can spending on six product categories distinguish retailers from hotels, restau
 
 On my test split, five models scored **93.18% accuracy**. K-nearest neighbors had the highest ROC AUC of the eight at **0.949**. ROC AUC measures how well a model ranks customers from the two groups across different decision thresholds.
 
-[Compare the results](https://github.com/SANJAYDURAI77/SMART-LIFE-ROBOTHON-/blob/main/results_summary.csv) · [See the ROC curves](https://github.com/SANJAYDURAI77/SMART-LIFE-ROBOTHON-/blob/main/fig5_roc.png) · [Try the idea in Route 77](#play-route-77)
+[Compare the results](https://github.com/SANJAYDURAI77/SMART-LIFE-ROBOTHON-/blob/main/results_summary.csv) · [See the ROC curves](https://github.com/SANJAYDURAI77/SMART-LIFE-ROBOTHON-/blob/main/fig5_roc.png) · [Try the idea in Route 77](#user-content-play-route-77)
 
 </details>
 
@@ -71,7 +71,7 @@ The closest signal is amber. That would win with just one vote. Look at the next
 <details>
 <summary><strong>◆ Board the mint train</strong></summary>
 
-**Made it!** Two mint diamonds outvote the nearest amber triangle. You just ran a **k-nearest neighbors** classifier by eye, with `k = 3`.
+**Made it!** Two mint diamonds outvote the nearest amber triangle. You just ran a **k-nearest neighbors** classifier by eye, with `k=3`.
 
 <img src="./assets/route-77-answer.svg" width="100%" alt="The three nearest signals are one amber triangle and two mint diamonds. Mint wins 2–1.">
 
