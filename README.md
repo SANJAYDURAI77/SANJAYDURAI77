@@ -17,7 +17,7 @@ I'm **Sanjay D**, a B.Tech student in AI and machine learning. I use React and T
 
 <p><a href="https://github.com/SANJAYDURAI77/JARCHATBOT"><picture><source media="(max-width: 650px)" srcset="./assets/studio/jar-compact.svg"><img src="./assets/studio/jar.svg" width="100%" alt="JAR Chatbot. A chat interface for a local language model, built with TypeScript, Vite and LM Studio. Open the repository."></picture></a></p>
 
-**All repositories** &nbsp; [Recently updated ↗](https://github.com/SANJAYDURAI77?tab=repositories&sort=updated) &nbsp; · &nbsp; [Most starred ↗](https://github.com/SANJAYDURAI77?tab=repositories&sort=stargazers)
+**All repositories** &nbsp; [Recently updated](https://github.com/SANJAYDURAI77?tab=repositories) &nbsp; · &nbsp; [Most starred](https://github.com/SANJAYDURAI77?tab=repositories&sort=stargazers)
 
 <details>
 <summary><strong>Code walkthrough</strong> · Photo uploads, model evaluation and local chat</summary>
