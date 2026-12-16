@@ -170,7 +170,7 @@ The closest signal is amber. That would win with just one vote. Look at the next
 
 ## Activity
 
-Open a month to see a change I made in 2026, or view my [latest contributions](https://github.com/SANJAYDURAI77#js-contribution-activity).
+Choose a 2026 highlight below or browse my [latest commits](https://github.com/search?q=author%3ASANJAYDURAI77+sort%3Aauthor-date-desc&type=commits&s=author-date&o=desc).
 
 <p align="center">
   <a href="https://github.com/SANJAYDURAI77/PORTFOLIO-WEBSITE/commit/14c4c68bed60a348139a5136ac5678732221124a" title="January 2026 · 4 contributions. See the fix for the portfolio build directory."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/month-jan-small.svg"><img src="./assets/explorer/month-jan.svg" width="32%" alt="January 2026 · 4 contributions. See the fix for the portfolio build directory."></picture></a>
