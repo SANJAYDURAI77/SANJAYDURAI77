@@ -9,12 +9,35 @@
 
 ## About me
 
-I'm **Sanjay D**, a software engineer and B.Tech student in AI and machine learning. I build full-stack applications, from database design and REST APIs to responsive React interfaces. I also work on computer vision, natural language processing and game development.
+I'm **Sanjay D**, a software engineer pursuing a B.Tech in AI and machine learning. I build full-stack web apps, work with computer vision and natural language processing, and experiment with game development.
 
-I'm building **JARVIS**, a personal assistant that uses voice commands to automate multi-step tasks.
+I like turning algorithms into things you can try. After [comparing eight classifiers](#user-content-model-lab), I turned the voting rule behind k-nearest neighbors into [Route 77](#user-content-play-route-77), a puzzle you can play here.
+
+<picture><source media="(max-width: 700px)" srcset="./assets/skills/jarvis-mobile.svg"><img src="./assets/skills/jarvis.svg" width="100%" alt="JARVIS · In development. A voice assistant that turns one request into a sequence of tasks."></picture>
 
 <a name="skill-map"></a>
 ## Technical skills
+
+Select a category to explore my code or project notes.
+
+<p align="center">
+  <a href="https://github.com/SANJAYDURAI77/REG_STD_PORTAL/blob/main/components/CGPACalculator.tsx#L7-L43" title="See how I calculate a semester GPA in TypeScript"><picture><source media="(max-width: 700px)" srcset="./assets/skills/languages-mobile.svg"><img src="./assets/skills/languages.svg" width="59%" alt="Languages · Python, Java, TypeScript, C, C++ (basic), SQL. See how I calculate a semester GPA in TypeScript."></picture></a>
+  <a href="https://github.com/SANJAYDURAI77/PORTFOLIO-WEBSITE/blob/main/src/components/BeforeAfterSlider.tsx#L20-L48" title="Explore the drag and touch controls in my React slider"><picture><source media="(max-width: 700px)" srcset="./assets/skills/frontend-mobile.svg"><img src="./assets/skills/frontend.svg" width="39%" alt="Frontend · React, HTML5, CSS3, Vite. Explore the drag and touch controls in my React slider."></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/SANJAYDURAI77/SMART-LIFE-ROBOTHON-/blob/main/rand.py#L87-L103" title="See how I train and evaluate classifiers with scikit-learn"><picture><source media="(max-width: 700px)" srcset="./assets/skills/ml-mobile.svg"><img src="./assets/skills/ml.svg" width="49%" alt="AI &amp; machine learning · TensorFlow, PyTorch, scikit-learn, OpenCV, Hugging Face. See how I train and evaluate classifiers with scikit-learn."></picture></a>
+  <a href="https://github.com/SANJAYDURAI77/PORTFOLIO-WEBSITE/blob/main/vite.config.ts#L6-L28" title="See how my Vite configuration resolves Figma assets"><picture><source media="(max-width: 700px)" srcset="./assets/skills/tools-mobile.svg"><img src="./assets/skills/tools.svg" width="49%" alt="Developer tools · Git, GitHub, VS Code, Cursor, Figma. See how my Vite configuration resolves Figma assets."></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/SANJAYDURAI77/AI-FARMING-ASSISTANT/blob/main/server.js#L62-L83" title="Open the Node.js endpoint that handles leaf photos"><picture><source media="(max-width: 700px)" srcset="./assets/skills/backend-mobile.svg"><img src="./assets/skills/backend.svg" width="24%" alt="Backend · Node.js, REST API development. Open the Node.js endpoint that handles leaf photos."></picture></a>
+  <a href="https://github.com/SANJAYDURAI77/HICET_MON_PORTAL#database" title="Read about SQL and Firebase in my campus portal"><picture><source media="(max-width: 700px)" srcset="./assets/skills/databases-mobile.svg"><img src="./assets/skills/databases.svg" width="24%" alt="Databases · Firebase, SQL. Read about SQL and Firebase in my campus portal."></picture></a>
+  <a href="https://github.com/SANJAYDURAI77/PORTFOLIO-WEBSITE/blob/main/src/components/sections/SkillsSection.tsx#L13-L39" title="View the game development tools in my portfolio source"><picture><source media="(max-width: 700px)" srcset="./assets/skills/games-mobile.svg"><img src="./assets/skills/games.svg" width="49%" alt="Game development · Unity, Unreal Engine, Godot, Blender. View the game development tools in my portfolio source."></picture></a>
+</p>
+
+<details>
+<summary>View skills as text</summary>
 
 - **Languages** · Python, Java, TypeScript, C, C++ (basic), SQL
 - **Frontend** · React, HTML5, CSS3, Vite
@@ -23,21 +46,6 @@ I'm building **JARVIS**, a personal assistant that uses voice commands to automa
 - **Databases** · Firebase, SQL
 - **Game Development** · Unity, Unreal Engine, Godot, Blender
 - **Developer Tools** · Git, GitHub, VS Code, Cursor, Figma
-
-<details>
-<summary><strong>Explore code examples</strong> · See how I use these tools</summary>
-
-<p align="center">
-  <a href="https://github.com/SANJAYDURAI77/REG_STD_PORTAL/blob/main/components/CGPACalculator.tsx#L7-L43" title="Languages · Python, TypeScript, JavaScript and C++. Open the TypeScript grade calculator."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/stack-languages-small.svg"><img src="./assets/explorer/stack-languages.svg" width="32%" alt="Languages · Python, TypeScript, JavaScript and C++. Open the TypeScript grade calculator."></picture></a>
-  <a href="https://github.com/SANJAYDURAI77/PORTFOLIO-WEBSITE/blob/main/src/components/BeforeAfterSlider.tsx#L20-L48" title="Frontend · React, HTML, CSS and Tailwind CSS. Open the React slider."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/stack-frontend-small.svg"><img src="./assets/explorer/stack-frontend.svg" width="32%" alt="Frontend · React, HTML, CSS and Tailwind CSS. Open the React slider."></picture></a>
-  <a href="https://github.com/SANJAYDURAI77/AI-FARMING-ASSISTANT/blob/main/server.js#L62-L83" title="Backend · Node.js, Express, Supabase and MySQL. Open the image analysis route."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/stack-backend-small.svg"><img src="./assets/explorer/stack-backend.svg" width="32%" alt="Backend · Node.js, Express, Supabase and MySQL. Open the image analysis route."></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/SANJAYDURAI77/SMART-LIFE-ROBOTHON-/blob/main/rand.py#L87-L103" title="ML and data · NumPy, pandas, scikit-learn and Matplotlib. Open the training pipeline."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/stack-data-small.svg"><img src="./assets/explorer/stack-data.svg" width="32%" alt="ML and data · NumPy, pandas, scikit-learn and Matplotlib. Open the training pipeline."></picture></a>
-  <a href="https://github.com/SANJAYDURAI77/PORTFOLIO-WEBSITE/blob/main/src/components/sections/SkillsSection.tsx#L13-L39" title="Games and 3D · Unity, Unreal Engine, Blender and Godot. View my game development tools."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/stack-games-small.svg"><img src="./assets/explorer/stack-games.svg" width="32%" alt="Games and 3D · Unity, Unreal Engine, Blender and Godot. View my game development tools."></picture></a>
-  <a href="https://github.com/SANJAYDURAI77/PORTFOLIO-WEBSITE/blob/main/vite.config.ts#L6-L28" title="Tools · Git, Figma, Vite and VS Code. See how Vite resolves my Figma assets."><picture><source media="(max-width: 700px)" srcset="./assets/explorer/stack-tools-small.svg"><img src="./assets/explorer/stack-tools.svg" width="32%" alt="Tools · Git, Figma, Vite and VS Code. See how Vite resolves my Figma assets."></picture></a>
-</p>
 
 </details>
 
